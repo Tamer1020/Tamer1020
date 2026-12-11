@@ -4,7 +4,7 @@
 
 I work on mobile robot navigation and computer vision in Python and C++. My projects include a ROS 2 robot that changes viewpoint to inspect a gauge, a road damage detector and a camera health monitor.
 
-Based in Germany. Available for **full-time junior engineering roles** and open to relocation to **Dubai, Abu Dhabi and the wider UAE**.
+
 
 ## Featured Engineering Projects
 
